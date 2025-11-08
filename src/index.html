@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Un gestionnaire de tâches simple pour apprendre la manipulation DOM et localStorage">
+    <title>Ma Todo List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Conteneur principal de l'application -->
+    <div class="conteneur-principal">
+        <!-- En-tête de l'application -->
+        <header class="entete">
+            <h1 class="titre-principal">📝 Ma Todo List</h1>
+            <p class="sous-titre">Gère tes tâches efficacement</p>
+        </header>
+
+        <!-- Section pour ajouter une nouvelle tâche -->
+        <section class="section-ajout-tache">
+            <div class="conteneur-input">
+                <input
+                    type="text"
+                    id="inputTache"
+                    class="input-tache"
+                    placeholder="Ajoute une nouvelle tâche..."
+                    aria-label="Champ pour ajouter une tâche"
+                >
+                <button
+                    id="boutonAjouter"
+                    class="bouton-ajouter"
+                    aria-label="Ajouter la tâche"
+                >
+                    Ajouter
+                </button>
+            </div>
+            <!-- Message d'erreur ou de feedback -->
+            <div id="messageErreur" class="message-erreur" aria-live="polite"></div>
+        </section>
+
+        <!-- Section statistiques -->
+        <section class="section-stats">
+            <div class="stat">
+                <span class="chiffre-stat" id="totalTaches">0</span>
+                <span class="label-stat">Total</span>
+            </div>
+            <div class="stat">
+                <span class="chiffre-stat" id="tachesTerminees">0</span>
+                <span class="label-stat">Terminées</span>
+            </div>
+            <div class="stat">
+                <span class="chiffre-stat" id="tachesRestantes">0</span>
+                <span class="label-stat">Restantes</span>
+            </div>
+        </section>
+
+        <!-- Section pour afficher la liste des tâches -->
+        <section class="section-liste-taches">
+            <ul id="listeTaches" class="liste-taches" aria-label="Liste des tâches">
+                <!-- Les tâches s'ajoutent dynamiquement ici via JavaScript -->
+            </ul>
+            <!-- Message quand la liste est vide -->
+            <div id="messageListe" class="message-vide">
+                ✨ Aucune tâche pour le moment. Ajoutes-en une!
+            </div>
+        </section>
+
+        <!-- Section actions globales -->
+        <section class="section-actions">
+            <button id="boutonEffacerTerminees" class="bouton-action" aria-label="Supprimer toutes les tâches terminées">
+                Effacer les tâches terminées
+            </button>
+            <button id="boutonEffacerTout" class="bouton-action bouton-danger" aria-label="Supprimer toutes les tâches">
+                Effacer tout
+            </button>
+        </section>
+
+        <!-- Pied de page -->
+        <footer class="pied-page">
+            <p>💡 Astuce: Tes tâches sont sauvegardées automatiquement!</p>
+        </footer>
+    </div>
+
+    <!-- Script principal -->
+    <script src="script.js"></script>
+</body>
+</html>
