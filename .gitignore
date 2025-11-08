@@ -1,0 +1,46 @@
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Fichiers temporaires
+*.tmp
+*.temp
+*.log
+*~
+~$*
+
+# Dossiers IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Node.js (si tu utilises npm)
+node_modules/
+package-lock.json
+
+# Python (si tu utilises Python)
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Sauvegardes et brouillons
+*.backup
+*.bak
+brouillon/
+test_personnel/
+
+# Fichiers volumineux (à gérer différemment)
+*.mp4
+*.avi
+*.zip
+*.rar
+
+# Fichiers de correction (à ne pas partager avec élèves)
+corrections_privees/
+solutions_prof/
+
+# Logs Claude Code (si présents)
+.claude/
+claude.log
