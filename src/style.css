@@ -3,13 +3,13 @@
    =========================== */
 
 :root {
-    /* Couleurs principales - Inspiré Material Design */
-    --couleur-primaire: #6200EE;
-    --couleur-accent: #03DAC6;
+    /* Couleurs principales - Palette motivante et apaisante */
+    --couleur-primaire: #4F7CAC;
+    --couleur-accent: #52B788;
     --couleur-fond: #FAFAFA;
     --couleur-surface: #FFFFFF;
-    --couleur-erreur: #CF6679;
-    --couleur-succes: #4CAF50;
+    --couleur-erreur: #E76F51;
+    --couleur-succes: #2D6A4F;
 
     /* Gris nuances */
     --couleur-texte: #212121;
@@ -49,7 +49,7 @@ html {
 
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #4F7CAC 0%, #52B788 100%);
     color: var(--couleur-texte);
     line-height: 1.6;
     min-height: 100vh;
@@ -77,7 +77,7 @@ body {
    =========================== */
 
 .entete {
-    background: linear-gradient(135deg, var(--couleur-primaire) 0%, #7C4DFF 100%);
+    background: linear-gradient(135deg, var(--couleur-primaire) 0%, #3D5A80 100%);
     color: white;
     padding: var(--espaceur-xxl) var(--espaceur-lg);
     text-align: center;
@@ -147,7 +147,7 @@ body {
 }
 
 .bouton-ajouter:hover {
-    background: #5700CC;
+    background: #3D5A80;
     transform: translateY(-2px);
     box-shadow: var(--ombre-lg);
 }
@@ -321,7 +321,7 @@ body {
 }
 
 .bouton-action.bouton-danger:hover {
-    background: #B55B62;
+    background: #D55A3A;
 }
 
 /* ===========================
@@ -393,7 +393,7 @@ body {
     }
 
     body {
-        background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+        background: linear-gradient(135deg, #2D4A66 0%, #1F3A4A 100%);
     }
 }
 
