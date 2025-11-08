@@ -34,3 +34,8 @@ Génère les fichiers:
 - src/index.html
 - src/style.css
 - src/script.js
+
+```
+**Prompt 2: Correction texte invisible Inout Box**
+```
+la couleur du texte utilisée dans l'inputbox de saisie des TODO ne permet pas la lecture (ton sur ton), les TODO sont bien capturés
